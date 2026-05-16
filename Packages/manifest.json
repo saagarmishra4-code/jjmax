@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "com.unity.xr.interaction.toolkit": "2.5.2",
+    "com.unity.xr.management": "4.4.0",
+    "com.unity.xr.oculus": "4.1.2",
+    "com.unity.render-pipelines.universal": "14.0.9",
+    "com.unity.postprocessing": "3.2.2",
+    "com.unity.cinemachine": "2.9.7",
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.textmeshpro": "3.0.6",
+    "com.unity.ugui": "1.0.0",
+    "com.unity.video": "1.0.0",
+    "com.unity.modules.video": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.vr": "1.0.0"
+  },
+  "scopedRegistries": []
+}
